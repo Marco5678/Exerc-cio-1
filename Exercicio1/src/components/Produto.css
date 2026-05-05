@@ -1,0 +1,33 @@
+.produto {
+  padding: 15px;
+  border-radius: 8px;
+  margin: 10px 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.produto h3 {
+  margin: 0 0 10px 0;
+  font-size: 20px;
+}
+
+.produto p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.em-estoque {
+  background-color: #e8f5e8;
+  border: 2px solid #4caf50;
+  color: #2e7d32;
+}
+
+.em-estoque p:last-child {
+  font-weight: bold;
+}
+
+.esgotado {
+  background-color: #ffebee;
+  border: 2px solid #f44336;
+  color: #c62828;
+}

@@ -1,0 +1,34 @@
+.painel-resumo {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  background-color: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+.painel-resumo h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.secao-numero,
+.secao-usuario,
+.secao-produto {
+  margin-bottom: 30px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.secao-numero h3,
+.secao-usuario h3,
+.secao-produto h3 {
+  margin-top: 0;
+  color: #555;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 5px;
+}
